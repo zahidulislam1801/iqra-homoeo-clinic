@@ -1,0 +1,8 @@
+{
+  "appId": "com.iqra.homoeoclinic",
+  "appName": "IQRA Homoeo Clinic",
+  "webDir": "www",
+  "backgroundColor": "#F3EFE8",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
