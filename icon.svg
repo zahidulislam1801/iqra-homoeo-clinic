@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14808f"/><stop offset="1" stop-color="#073f48"/></linearGradient>
+<linearGradient id="gd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc25a"/><stop offset="1" stop-color="#e8890c"/></linearGradient>
+</defs>
+<rect width="600" height="600" rx="132" fill="url(#bg)"/>
+<!-- idea bulb (from the IQRA logo), sits inside the stethoscope cradle -->
+<g transform="translate(300 100) scale(.8) translate(-300 -100)">
+<g fill="none" stroke="url(#gd)" stroke-linecap="round" stroke-linejoin="round" stroke-width="20">
+<path d="M300 109V134M191 158L209 176M409 158L391 176M151 256H175M449 256H425"/>
+<path d="M269 366V342C269 312 221 296 221 251A79 79 0 0 1 379 251C379 296 331 312 331 342V366Z"/>
+<path stroke-width="7" stroke="#fff3d0" d="M261 234C261 218 269 206 283 200"/></g>
+<rect x="271" y="386" width="58" height="12" rx="6" fill="#e8890c"/>
+<path fill="#c46c00" d="M280 404H320L314 418Q300 427 286 418Z"/></g>
+<!-- stethoscope: ear tips, U tubing, chest piece -->
+<path d="M170 372V412C170 464 216 480 300 480C384 480 430 464 430 412V372" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="url(#gd)"><rect x="155" y="338" width="30" height="48" rx="15"/><rect x="415" y="338" width="30" height="48" rx="15"/></g>
+<rect x="290" y="480" width="20" height="24" fill="#fff"/>
+<circle cx="300" cy="530" r="36" fill="url(#gd)"/><circle cx="300" cy="530" r="19" fill="#073f48"/><circle cx="300" cy="530" r="7" fill="#ffc25a"/>
+</svg>
